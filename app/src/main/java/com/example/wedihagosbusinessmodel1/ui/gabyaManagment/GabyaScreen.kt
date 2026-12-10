@@ -121,7 +121,10 @@ fun GabyaScreen(
                         enter = scaleIn() + fadeIn(),
                         exit = scaleOut() + fadeOut()
                     ){
-                        BadgedBox(badge = { Badge{ Text(text = flaggedCount.toString()) } }){
+                        BadgedBox(
+                            badge = { Badge{ Text(text = flaggedCount.toString()) } },
+                            modifier = Modifier.padding(end = 10.dp)
+                        ){
                             IconButton(onClick = { showFlaggedDialog = true } ) {
                                 Icon(imageVector = Icons.Default.Notifications, contentDescription = null, tint = Color.White)
                             }
