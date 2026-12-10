@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+ <!--Main Screen-->
+    <!--Home Screen -->
+    <color name="Home_card_content">#4D03FFE1</color>
+    <color name="Home_card_onClick">#e2725b</color>
+    <color name="Home_card_background1">#FF2B2B2A</color>
+    <color name="Home_card_background2">#232222</color>
+    <color name="Home_card_border">#FFD15F27</color>
+    <color name="Home_menu_text">#FFD15F27</color>
+    <color name="Home_appbar_background">#4D0D7367</color>
+    <color name="Home_appbar_text">#FB5300</color>
+    <color name="Home_card_border1">#952E6F</color>
+    <color name="Home_screen_background">#343a40</color>
+    <color name="Home_screen_background2">#2f3e46</color>
+
+<!--Farmer Deal -->
+    <!--Home Deal Screen-->
+    <color name="deal_screen_background">#FFFFFF</color>
+    <color name="deal_screen_background1">#333533</color>
+
+    <color name="deal_screen_appbar_background">#333533</color>
+
+    <color name="Deal_card_background">#276585</color>
+    <color name="Deal_card_background1">#136285</color>
+    <color name="Deal_card_background2">#952E6F</color>
+    <color name="Deal_card_content">#333533</color>
+    <color name="Deal_card_content1">#FFFFFF</color>
+
+    <color name="Deal_FloatingButton_background">#FB5300</color>
+    <color name="Deal_FloatingButton_text">#2B2B2A</color>
+
+    <!--Add Deal-->
+    <color name="Deal_addFarmer_button_border">#003324</color>
+    <color name="Deal_addFarmer_button_border2">#A4133C</color>
+    <color name="Deal_addFarmer_button_background">#952E6F</color>
+    <color name="Deal_addFarmer_button_background1">#007776</color>
+    <color name="Deal_addFarmer_box_border">#952E6F</color>
+    <color name="Deal_addFarmer_radio_button">#952E6F</color>
+    <color name="Deal_addFarmer_button_text_background">#232222</color>
+    <color name="Deal_addFarmer_button_border_onFocused">#8f000b</color>
+
+    <color name="Deal_addFarmer_appbar_background">#333533</color>
+
+    <!--Detail Deal-->
+    <color name="Detail_Deal_card_background">#5A8727</color>
+    <color name="Deal_Detail_Product_card_onSelected">#0f7868</color>
+    <color name="Deal_Detail_Product_card_unSelected">#CAC2B8</color>
+
+
+<!--Farmer Loan -->
+    <!--Home Loan Screen-->
+    <color name="Loan_Screen_appbar_background">#333533</color>
+
+    <color name="Loan_screen_background">#FFFFFF</color>
+    <color name="Loan_screen_background1">#333533</color>
+
+    <color name="Address_Farmer_card_onSelected">#0f7868</color>
+    <color name="Address_Farmer_card_unSelected">#5c677d</color>
+    <color name="Address_Farmer_card_border">#952E6F</color>
+    <color name="Address_Farmer_card_border1">#0f7868</color>
+    <color name="Address_Farmer_card_Text">#e7ecef</color>
+
+    <!--Add Loan-->
+    <color name="Add_Loan_Date_Picker_background">#023e7d</color>
+    <color name="Add_Loan_Date_Picker_background1">#952E6F</color>
+    <color name="Add_Loan_Date_Picker_Title">#030304</color>
+    <color name="Add_Loan_Date_Picker_Done">#00cc66</color>
+    <color name="Add_Loan_Date_Picker_Date">#00cc66</color>
+    <color name="Add_Loan_Date_Picker_Date1">#3a86ff</color>
+
+
+    <!--Detail Loan-->
+    <color name="Detail_Loan_card_background">#333533</color>
+    <color name="Detail_Loan_Table_Header_background">#003366</color>
+    <color name="Detail_Loan_Table_Header_background1">#333333</color>
+    <color name="Detail_Loan_Table_Header_text">#FFFFFF</color>
+    <color name="Detail_Loan_Table_Header_text1">#D9D9D9</color>
+    <color name="Detail_Loan_Table_Header_text11">#FFD700</color>
+    <color name="Detail_Loan_Table_Header_text12">#024375</color>
+    <color name="Detail_Loan_Table_Header_text13">#A7023E</color>
+    <color name="Detail_Loan_Table_Header_text131">#89023e</color>
+    <color name="Detail_Loan_Table_Header_text14">#4e148c</color>
+    <color name="Detail_Loan_Table_Header_text16">#09C55C</color>
+    <color name="Detail_Loan_Table_Header_text17">#F1ABB9</color>
+    <color name="Detail_Loan_Table_Header_text18">#30D5C8</color>
+    <color name="Detail_Loan_Table_Header_text19">#C2452D</color>
+    <color name="Detail_Loan_Table_Header_text20">#BF00FF</color>
+    <color name="Detail_Loan_Table_Header_text21">#6BCA18</color>
+    <color name="Detail_Loan_Table_Header_text2">#FFFF00</color>
+    <color name="Detail_Loan_Table_cell_background">#E6F0FA</color>
+    <color name="Detail_Loan_Table_cell_background_even">#F5F5F5</color>
+    <color name="Detail_Loan_Table_cell_background_odd">#FFFFFF</color>
+    <color name="Detail_Loan_Table_cell_text">#003366</color>
+    <color name="Detail_Loan_Table_cell_text1">#000000</color>
+    <color name="Detail_Loan_Table_Total_cell_text">#003366</color>
+    <color name="Detail_Loan_Table_Total_cell_text1">#051949</color>
+    <color name="Detail_Loan_Table_Row_Selected">#FF7936</color>
+    <color name="Detail_Loan_Table_Row_Selected1">#FB5300</color>
+    <color name="Detail_Loan_Tab_text">#D9D9D9</color>
+    <color name="Detail_Loan_Tab_background">#023e7d</color>
+
+
+    <color name="Final_Loan_TextField_background">#d100d1</color>
+    <color name="Final_Loan_Total_Balance_Header_text">#023e7d</color>
+    <color name="Final_Loan_Description_background_text">#d100d1</color>
+    <color name="Final_Loan_Total_Balance_background_text">#F5F5F5</color>
+
+    <!--Daily Sells-->
+    <color name="Sells_Tab_Row_background">#FB1500</color>
+    <color name="Sells_Tab_Row_background1">#FF0000</color>
+    <color name="Add_Sells_TextField_background">#e01e37</color>
+    <color name="Add_Sells_Status_TextField_background">#f00c18</color>
+    <color name="Add_Sells_Total_Amout_background">#6d597a</color>
+    <color name="Home_Sells_Categories_background">#e36414</color>
+    <color name="Add_Sells_PaymentStatus_background">#a5be00</color>
+    <color name="Gabya_background">#212529</color>
+    <color name="Gabya_background1">#0F0F0F</color>
+    <color name="Gabya_background2">#111116</color>
+    <color name="Gabya_Card_background">#343a40</color>
+    <color name="Gabya_Card_Border_background">#52b788</color>
+    <color name="Gabya_Card_Title_background">#e9ecef</color>
+    <color name="Gabya_Card_Title_background2">#FFFF00</color>
+
+
+    <color name="Withdrawal_TextField_background">#D9534F</color>
+    <color name="Deposit_TextField_background">#00BFA5</color>
+    <color name="Deposit_TextField_background1">#20943B</color>
+
+    <color name="error_badge">#FFCDD2</color>        <!-- light red -->
+    <color name="progress_badge">#C8E6C9</color>     <!-- light green -->
+    <color name="badge_text">#000000</color>
+
+
+</resources>

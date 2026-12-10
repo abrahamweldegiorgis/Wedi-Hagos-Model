@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wedi Hagos</string>
+
+    <string name="wedi_hagos">ወዲ ሓጎስ</string>
+    <string name="developed_by_21_4L">Developed By: 21 4L</string>
+
+    --- homeApp
+    <string name="top_appbar_home_screen">መጀመርታ ስክሪን</string>
+    <string name="daily_sells">መዓልታዊ መሸጣ</string>
+    <string name="gabya">ጋብያ</string>
+    <string name="gabya_management">ምሕደራ ጋብያ</string>
+    <string name="transactions">ዕማም ንግዲ</string>
+    <string name="deal">ውዕል ሓረስታይ</string>
+    <string name="loans">ለቓሕ ሓረስታይ</string>
+    <string name="note">ኖት መዘኻኸሪ</string>
+    <string name="work_flow">ዋሕዚ ስራሕ</string>
+
+    <string name="database_exported">ዳታቤዝ ናብ ወጻኢ ተላኢኹ</string>
+    <string name="database_imported">ዳታቤዝ ካብ ወጻኢ ዝኣተወ</string>
+    <string name="please_wait_while_fetching_and_importing_database">ዳታቤዝ ኣብ ምምጻእን ምእታውን ቁሩብ ክንጽበ …</string>
+    <string name="please_wait_while_exporting_database">ዳታቤዝ እናሰደድኩም ቁሩብ ተጸበዩ …</string>
+
+    --navigation drawer
+    <string name="navigation_header">Navigation Header</string>
+    <string name="file">መዝገብ</string>
+    <string name="profile">መግለፂ</string>
+    <string name="backup">ቅዳሕ ኣትርፍ</string>
+    <string name="restore">ቅዳሕ ምምላስ</string>
+    <string name="language">ቛንቃ</string>
+    <string name="applock_options">ኣማራጺታት ምዕጻው ኣፕ</string>
+    <string name="settings">ቅጥዕታት</string>
+    <string name="app_lock_options">ኣማራጺታት ምዕጻው ኣፕ</string>
+    <string name="page">ገጽ</string>
+    <string name="lock_rotation_landscape">ምዝዋር መዕጸዊ</string>
+
+
+    --dailySells
+    <string name="top_appbar_daily_sells_screen">መዝገብ መሸጣ ኩሉ ስክሪን</string>
+    <string name="empty_daily_sells_list">ኣብዚ መዓልቲ እዚ ዝኾነ ይኹን መዝገብ መሸጣ ኣይተረኽበን።</string>
+    <string name="no_dates_added_yet">ዕለታት ኣይተወሰኸን ገና</string>
+    <string name="no_dates_added_yet_for">ዕለታት ናይ %1$s ገና ኣይተወሰኸን</string>
+    <string name="select_year_first">መጀመርታ ዓመት ምረጹ!</string>
+    <string name="select_month_first">መጀመርታ ወርሒ ምረጹ!</string>
+
+
+    --homeSells
+    <string name="current_sells">ዕለት መሸጣ፤ %1$s</string>
+    <string name="farmer_payment">ሓረስታይ ክፍሊት</string>
+    <string name="sells">መሸጣ</string>
+    <string name="profit">ኣታዊ</string>
+    <string name="factur">ፋክቱር</string>
+    <string name="report">ጸብጻብ</string>
+    <string name="general_transported">ሓፈሻዊ መኪና ጽዕነት</string>
+
+    --seachScreen
+    <string name="top_appbar_search_screen">ስክሪን ምድላይ</string>
+
+    --code
+    <string name="top_appbar_code_screen">ኮድ ስክሪን</string>
+    <string name="empty_code_list">ገና ዝኾነ ኮድ ኣይተወሰኸን!</string>
+    <string name="delete_content_multiple_code">%1$s ዝተመርጹ ኮዳት ክስረዙ እዮም፣ ርግጸኛ ዲኻ ክትቅጽል ትደሊ?</string>
+    <string name="delete_all_content_code">ኩሎም ኮዳት ምድምሳስ</string>
+    <string name="delete_selected_code">%1$s ዝተመርጹ ኮዳት ምድምሳስ</string>
+    <string name="delete_content_code">ነዚ ኮድ ክትድምስሶ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="empty_code_record_list">ናይዛ መኪና ዝኾነ ኮድ ሓረስታይ ኣይተወሰኸን!</string>
+    <string name="grand_total_code_table">ጠቕላላ ብዝሒ ፍርያት፤</string>
+
+    --addCode
+    <string name="top_appbar_add_code_screen">ኮድ ምውሳኽ ስክሪን</string>
+    <string name="conflict_code">ግርጭት…ኮድ ድሮ ኣሎ።</string>
+    <string name="code_added_successfully">ኮድ ብዓወት ተወሰኸ</string>
+    <string name="add_code">ኮድ ምውሳኽ</string>
+    <string name="invalid_farmer_name">ዘይሕጋዊ ስም ሓረስታይ! ካብቲ ዝርዝር ምረጽ።</string>
+    <string name="check_product_existence">ዘይሕጋዊ ፍርያት! ሓረስታይ እዚ ፍርያት የብሉን። መጀመርታ ነዚ ፍርያት ሓረስታይ ውዕል ፍጠሩ!!</string>
+
+    --updateCode
+    <string name="top_appbar_update_code_screen">ኮድ ምዕራይ ስክሪን</string>
+    <string name="update_code">ኮድ የዐሪ</string>
+    <string name="code_updated_successfully">ኮድ ብዓወት ተዓርዩ</string>
+
+    --generalTransported
+    <string name="top_appbar_general_transported_screen">ሓፈሻዊ መኪና ስክሪን</string>
+    <string name="empty_general_transported_list">"ገና መኪና ኣይተወሰኸትን፡ መጀመርታ ሓፈሻዊ መኪና ምላእ!</string>
+    <string name="no_products">ፍርያት የለን</string>
+    <string name="delete_general_transported_validation">ነዝ ሓፈሻዊ ጽዕነት መኪና ክትድምስሶ ኣይትኽእልን ኢኻ፣ ዝርዝር ኮድ ዝሓዘ እዩ። ነዛ መኪና ንምድምሳስ ኩሉ ምስኣ ዝተኣሳሰር ኮድ ክትድምስስ ኣለካ።</string>
+
+    --addGeneralTransported
+    <string name="top_appbar_add_general_transported_screen">ሓፈሻዊ መኪና ምውሳኽ ስክሪን</string>
+    <string name="general_transported_added_successfully">ሓፈሻዊ መኪና ብዓወት ተወሰኸ</string>
+    <string name="invalid_address">ዘይሕጋዊ ኣድራሻ! ካብቲ ዝርዝር ምረጹ!</string>
+    <string name="product_added_successfully">ፍርያት ብዓወት ተወሰኸ</string>
+    <string name="empty_product_and_quantity">ፍርያትን ብዝሕን ኣእትዉ</string>
+    <string name="product_list_title">ዝርዝር ፍርያት</string>
+
+    --updateGeneralTransported
+    <string name="top_appbar_update_general_transported_screen">ሓፈሻዊ መኪና ምዕራይ ስክሪን</string>
+    <string name="update_general_transported">ሓፈሻዊ መኪና ምዐሪ</string>
+    <string name="general_transported_updated_successfully">ሓፈሻዊ መኪና ብዓወት ተዓርዩ</string>
+    <string name="delete_selected_general_transported">ነዚ ሓፈሻዊ መኪና ክትድምስሶ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="delete_content_product">ነዚ ፍርያት ክትድምስሶ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="delete_content_multiple_product">%1$s ዝተመርጹ ፍርያት ክስረዙ እዮም፣ ርግጸኛ ዲኻ ክትቅጽል ትደሊ?</string>
+    <string name="update_product_and_quantity">ፍርያትን ብዝሕን የዐሪ</string>
+    <string name="delete_all_product">ኩሉ ፍርያት ምድምሳስ</string>
+    <string name="delete_selected_Product">%1$s ዝተመርጹ ፍርያት ምድምሳስ</string>
+    <string name="product_already_used">ፍርያት ኣብ ገለ ናይ ሓረስቶት ኮዳት ይጥቀም። ነዚ ፍርያት ንምድምሳስ መጀመርታ ምስዚ ፍርያት ዝተኣሳሰሩ ኮዳት ኣጽርዮም።</string>
+    <string name="address_already_used">ነዚ ኣድራሻ ክትቅይሮ ኣይትኽእልን ኢኻ፣ ምኽንያቱ እዚ ኣድራሻ ኣብዚ ዕለት ኣብ ዝርዝር ኮድ ተዛማዲ ዳታ ከም ዘለዎ ረኺቡ ኣሎ፣ክትቅይሮ እንተደሊኻ መጀመርታ ምስዚ ኣድራሻ ዝተኣሳሰሩ ኮዳት ክትድምስስ ኣለካ።</string>
+    <string name="more">[+%1$s ዝያዳ]</string>
+    <string name="less">[%1$s ጎዶሎ]</string>
+
+
+
+    --productSells
+    --homeSells
+    <string name="grand_total_sell">ጠቕላላ መሸጣ:</string>
+    <string name="empty_sells_day_record">ዝኾነ ፍርያት መሸጣ የለን፣ መጀመርታ ሓፈሻዊ መኪና ምላእ!!</string>
+    <string name="empty_sells_list">ኣብዚ መዓልቲ እዚ ዝኾነ ይኹን መዝገብ መሸጣ %1$s ኣይተረኽበን።</string>
+    <string name="status_updated">ክፍሊት ተሓዲሱ</string>
+    <string name="delete_content_sell">ነዚ መሸጣ ክትድምስሶ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="delete_all_content_sells">ኩሉ %1$s መሸጣታት ምድምሳስ</string>
+    <string name="delete_selected_sells">%1$s ምድምሳስ ዝተመርጸ %2$s መሸጣታት</string>
+    <string name="delete_content_multiple_sells">%1$s ዝተመርጹ መሸጣታት ክስረዙ እዮም፣ ርግጸኛ ዲኻ ክትቅጽል ትደሊ?</string>
+    <string name="with_kisha">ኪሻ (0.0)</string>
+    <string name="with_gabya">ዓብይ ጋብያ: (10.0 / ጋብያ)</string>
+    <string name="custom_gabya">ፍሉይ ጋብያ</string>
+    <string name="gabya_deduction">ዕያር ጋብያ: (%1$s / ጋብያ)</string>
+
+    --addSells
+    <string name="top_appbar_sell_add">መሸጣ ምውሳኽ ስክሪን</string>
+    <string name="sells_added_successfully">መሸጣ ብዓወት ተወሰኸ</string>
+    <string name="quantity_error_message">ብዝሒ ጋብያ ናይ %1$s ኣረጋግጽ፣ ዝተሓተ ኪሎ %2$s ክኸውን ኣለዎ ወይ ድማ ጋብያ በዚሑካ ኣሎ። ስለዚ እንደገና ፈትን።</string>
+    <string name="quantity_validation_message">ብዝሒ ጋብያ ነጥቢ ወይ ፍርቂ ትምዝግብ ፍቁድ ኣይኮነን።</string>
+    <string name="total_amount">ጠቕላላ መጠን ገንዘብ : %1$s ናቅፋ</string>
+    <string name="required_gabya_mortgage">ዘድሊ ትሕጃ ጋብያ : %1$s ናቅፋ</string>
+    <string name="gabya_mortgage">ትሕጃ ጋብያ</string>
+    <string name="kg_deduction_per_gabya">ዕያር ኪሎ ንሓደ ጋብያ</string>
+    <string name="kg_deduction_label">ዕያር ጋብያ/ኪሻ</string>
+    <string name="kg_deduction_custom_required">ንሓደ ጋብያ ቅኑዕ ዝኾነ ዕያር ምጉዳል ኣእቱ</string>
+    <string name="code_not_found_message">ኮድ ኣይተረኽበን።</string>
+    <string name="codelist_only_locked_title">ዝርዝር ኮድ ጥራይ (ተዓጽዩ)</string>
+    <string name="free_code_input_unlocked_title">ነጻ ኮድ ምእታው (ዝተኸፍተ)</string>
+    <string name="codelist_only_locked_content">"ካብቲ ዝጸንሐ ዝርዝር ኮድ ጥራይ ኢኻ ኮድ ክትመርጽ ትኽእል። ዘይተመዝገበ ኮድ ኪትመልእ ኣይፍቐድን እዩ።"</string>
+    <string name="free_code_input_unlocked_content">"ዝኾነ ኮድ ዋላ ኣብ ዝርዝር ናይቶም ዘለዉ ኮዳት እንተዘይተመዝገበ ከተእቱ ናጻ ኢኻ።"</string>
+
+
+
+
+    --updateSells
+    <string name="top_appbar_sell_update">መሸጣ ምዕራይ ስክሪንn</string>
+    <string name="sells_updated_successfully">መሸጣ ብዓወት ተዓርዩ</string>
+
+
+    --farmerPayment
+    <string name="empty_farmer_payment_day_record">ክፍሊት ሓረስታይ የለን፣ መጀመርታ ሓፈሻዊ መኪና ምላእ!!</string>
+    <string name="grand_total_farmer_payment_table">ጠቕላላ ክፍሊት ሓረስታይ፤ </string>
+    <string name="empty_farmer_payment_list">ኣብዚ መዓልቲ እዚ ዝኾነ ይኹን መዝገብ ሓረስታይ ክፍሊት ናይ %1$s ኣይተረኽበን።</string>
+
+
+    --farmerFactur
+    <string name="pending_farmer_factur_list">%1$s ሽያጥ ኣብዚ ዕለት ኣሎ፣ ግን ፋክቱር ኣይተሰርሐን ኣሎ።</string>
+    <string name="empty_farmer_factur_list">ኣብዚ መዓልቲ እዚ ዝኾነ ፋክቱር %1$s ኣይተረኽበን።</string>
+    <string name="empty_farmer_factur_day_record">ናይ ሓረስታይ ፋክቱር መዝገብ የለን፣ መጀመርታ ሓፈሻዊ መኪና ምላእ!!</string>
+    <string name="warning_content">ዘይምሉእ ክፍሊት። ኩሉ ኩነታት ክፍሊት ናይ %1$s መርምሩ። %2$s ዝተረፈ "ኣይተሰርሐን" ክፍሊት ተረኺቡ ኣሎ። እዚ ዝፍጠር እቲ ክፍሊት ኣቐዲምካ ምስ እትምድቦ ድሕሪኡ ሓደስቲ መሸጣ ምስ እትውስኽ እዩ።
+        ስለዚ ክፍሊት ዳግማይ መድቡ ውይ ኣተዓራርዩ እዋናዊ ሓበሬታ ብዛዕባ እቲ ክፍሊታት ንምርካብ።</string>
+    <string name="half_total_farmer_payment">ጠቕላላ ፍርቂ ክፍሊት ሓረስታይ ፤</string>
+    <string name="total_farmer_payment_table">ጠቕላላ ክፍሊት ሓረስታይ፤ </string>
+
+    --warningTable
+    <string name="grand_total_warning_table">ጠቕላላ %1$s ክፍሊት: </string>
+
+
+    --profit
+    <string name="empty_profit_day_record">መዝገብ መኽሰብ የለን፣ መጀመርታ ሓፈሻዊ መኪና ምላእ!!</string>
+    <string name="empty_profit_list">ኣብዚ መዓልቲ እዚ ዝኾነ ይኹን መዝገብ መኽሰብ %1$s ኣይተረኽበን።</string>
+
+    --report
+    --report tab screen
+    <string name="unpaid_customers">ዘይክፈሉ ዓማዊል</string>
+    <string name="late_paid_customers">ደንጉዮም ዝኸፈሉ ዓማዊል</string>
+    <string name="today_report">ጸብጻብ</string>
+
+    -latePaidCustomer
+    <string name="empty_late_paid_customer_list">ኣብዚ መዓልቲ እዚ ዝኾነ ይኹን መዝገብ ደንጉዮም ዝኸፈሉ ዓማዊል ኣይተረኽበን።</string>
+    <string name="grand_total_late_paid_sells_table">ጠቕላላ ድሒሩ ዝተኸፍለ መሸጣ </string>
+
+    --unpaidCustomers
+    <string name="empty_unpaid_customer_list">ኣብዚ መዓልቲ እዚ ዝኾነ ይኹን መዝገብ ዘይተኸፍለ ዓማዊል ኣይተረኽበን።</string>
+    <string name="grand_total_unpaid_sells_table">ጠቕላላ ዘይተኸፍለ መሸጣታት፤ </string>
+
+    --todayReport
+    <string name="loss_or_excess_details">ጎደሎ ወይ ዝያዳ ዝርዝር</string>
+    <string name="loss_or_excess">ጎደሎ ወይ ዝያዳ</string>
+    <string name="loss_or_excess_amount">%1$s መጠን ገንዘብ</string>
+    <string name="delete_content_variance">ነዚ ፍልልይ ክትድምስሶ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="empty_today_report_list">ኣብዚ መዓልቲ እዚ ዝኾነ ጸብጻብ የለን።</string>
+    <string name="total_sells">ጠቕላላ መሸጣ</string>
+    <string name="total_factur">ጠቕላላ ፋክቱር</string>
+    <string name="total_income">ጠቕላላ ኣታዊ</string>
+    <string name="paid_factur">ዝኽፈል ፋክቱር</string>
+    <string name="half_paid_factur">ፍርቂ ክፍሊት ዘለዎ ፋክቱር</string>
+    <string name="unpaid_factur">ዘይተኸፍለ ፋክቱር</string>
+    <string name="unpaid_customer_sells">ዘይተኸፍለ መሸጣ</string>
+    <string name="variance_info">ዝኾነ ጎደሎ ወይ ዝያዳ እንተሃልዩ ኣብዚ ኣብ ታሕቲ ዘሎ ባተን ብምጥዋቕ ምውሳኽኩም ኣረጋግጹ፣ እንተዘይኮይኑ ኣብ ዜሮ ፍልልይ ጠውቑ።</string>
+    <string name="loss_or_excess_add">ጎደሎ ወይ ዝያዳ ወስኽ</string>
+    <string name="zero_variance">ዜሮ ፍልልይ</string>
+    <string name="loss">ጎደሎ</string>
+    <string name="excess">ዝያዳ</string>
+    <string name="total_balance_after_loss_or_excess">ጠቕላላ ገንዘብ ድሕሪ %1$s</string>
+
+
+    --expensesTab
+    <string name="expenses">ወጻኢታት</string>
+    <string name="farmer_expenses">ወጻኢታት ሓረስታይ</string>
+    <string name="check_factur_status">ክፍሊት ዘለዎም ፋክቱራት ኣብዚ ክረኣዩ ኣለዎም፣ ስለዚ ኩነታት ናይቲ ሓረስታይ ክፍሊታት ርኣዩ።</string>
+
+    --expenses
+    <string name="delete_content_multiple_expense">%1$s ዝተመርጸ ወጻኢታት ክስረዝ እዩ፣ ክትቅጽል ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="expense_details">ዝርዝር ወጻኢታት</string>
+    <string name="empty_expense_list">ኣብዚ ዕለት እዚ መዝገብ ወጻኢታት የለን!</string>
+    <string name="delete_all_content_expense">ኩሉ ወጻኢታት ምድምሳስ</string>
+    <string name="delete_selected_expense">%1$s ዝተመርጹ ወጻኢታት ምድምሳስ</string>
+    <string name="delete_content_expense">ነዚ ወጻኢ ክትድምስሶ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="grand_total_expense_table">ጠቕላላ ወጻኢታት፤ </string>
+    <string name="update_expense">ወጻኢ ኣሐድስ</string>
+    <string name="expense_updated_successfully">ወጻኢ ብዓወት ተሓዲሱ</string>
+    <string name="expense_added_successfully">ወጻኢ ብዓወት ተወሲኹ</string>
+
+
+    --farmerExpense
+    <string name="delete_content_multiple_farmer_expense">%1$s ዝተመርጸ ወጻኢታት ሓረስታይ ክስረዝ እዩ፣ ክትቅጽል ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="farmer_expense_details">ዝርዝር ወጻኢታት ሓረስታይ</string>
+    <string name="empty_farmer_expense_list">ኣብዚ ዕለት እዚ መዝገብ ወጻኢታት ሓረስታይ የለን!</string>
+    <string name="delete_all_content_farmer_expense">ኩሉ ወጻኢታት ሓረስታይ ምድምሳስ</string>
+    <string name="delete_selected_farmer_expense">%1$s ዝተመርጹ ወጻኢታት ሓረስታይ ምድምሳስ</string>
+    <string name="delete_content_farmer_expense">ነዚ ናይ ሓረስታይ ወጻኢታት ክትድምስስዎ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="grand_total_farmer_expense_table">ጠቕላላ ወጻኢታት ሓረስታይ፤ </string>
+    <string name="update_farmer_expense">ወጻኢ ሓረስታይ ኣሐድስ</string>
+    <string name="farmer_expense_updated_successfully">ወጻኢ ሓረስታይ ብዓወት ተሓዲሱ</string>
+    <string name="title_add_farmer_expense_to_loan">ኣድራሻኡን ናይ መን ሓረስታይ ምዃኑን ኣብዚ ኣብ ታሕቲ ዘሎ ቦታ ብምምላእ ብዛዕባ ወጻኢታት ሓረስታይ ዝያዳ ሓበሬታ ወስኹሉ።</string>
+    <string name="farmer_address_header">ኣድራሻ ሓረስታይ</string>
+    <string name="select_address_first_to_get_list_of_farmer_names">ዝርዝር ኣስማት ሓረስቶት ንምርካብ መጀመርታ ኣድራሻ ምረጽ</string>
+    <string name="farmer_address">ኣድራሻ ሓረስታይ፡ %1$s</string>
+    <string name="payment_status">ኩነታት ክፍሊት</string>
+
+
+    --gabya
+    <string name="top_appbar_gabya_screen">ጋብያ ስክሪን</string>
+    <string name="empty_gabya_list">ዝርዝር ናይ ጋብያስ የለን፥ ኣብዚ ንምርኣይ ናይ መጀመርታ መሸጣ ምላእ።</string>
+    <string name="gabya_details">%1$s ጋብያ ዝርዝር</string>
+    <string name="confirm_change">ለውጢ ኣረጋግጽ</string>
+    <string name="confirm_mark_incomplete">%1$s ቁጽሪ ጋብያ ከም ዘይተመልሰ ምልክት ክግበረሉ እዩ።ርግጸኛ ዲኻ ክትቅጽል ትደሊ?</string>
+    <string name="is_completed">ምምላስ ጋብያ</string>
+    <string name="returned">ዝተመልሰ ጋብያ</string>
+    <string name="not_returned">ዘይተመልሰ ጋብያ</string>
+    <string name="select_gabya_status">ኩነታት ጋብያ ምረጹ</string>
+    <string name="gabya_attention_title">ዝተመልሱ ጋብያታት ዘይተደምሰሱ</string>
+
+
+    --loan
+    <string name="top_appbar_loan_home">ልቓሕ ሓረስታይ ስክሪን</string>
+    <string name="empty_loan_list">ገና ሓረስታይ ኣይተወሰኸን፣ መጀመርታ ውዕል ምላእ!</string>
+
+
+    --addLoan
+    <string name="top_appbar_loan_add">ልቓሕ ምውሳኽ ስክሪን</string>
+    <string name="loan_added_successfully">ልቓሕ ብዓወት ተወሰኸ</string>
+    <string name="add_loan">ልቓሕ ምውሳኽ</string>
+
+    --updateLoan
+    <string name="top_appbar_loan_update">ምሕዳስ ልቓሕ ስክሪን</string>
+    <string name="loan_updated_successfully">ልቓሕ ብዓወት ተሓዲሱ</string>
+    <string name="update_loan">ልቓሕ ኣሐድስ</string>
+
+    --detailLoanTab
+    <string name="top_appbar_loan_detail_tab">ዝርዝር ልቓሕ ስክሪን</string>
+    <string name="add_loan_tab">ልቓሕ ምውሳኽ</string>
+    <string name="final_loan_settlement_tab">ምውርራድ ልቓሕ</string>
+
+    --loanList
+    <string name="delete_content_multiple_loan">%1$s ዝተመርጹ ልቓሓት ክስረዙ እዮም፣ ርግጸኛ ዲኻ ክትቅጽል ትደሊ?</string>
+    <string name="delete_all_content_loan">ኩሉ ልቓሕ ምድምሳስ</string>
+    <string name="delete_selected_loan">%1$s ዝተመርጹ ልቓሓት ምድምሳስ</string>
+    <string name="delete_content_loan">ነዚ ናይ ሓረስታይ ልቓሕ ክትድምስስዎ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+    <string name="empty_loan_record_list">ናይዚ ሓረስታይ ዝኮነ መዝገብ ልቓሕ የለን።</string>
+    <string name="grand_total_loan_table">ጠቕላላ ልቓሕ፤ </string>
+
+    --finalLoanSettlement
+    <string name="grand_total_farmer_payment">ጠቕላላ ክፍሊት ሓረስታይ፤ </string>
+    <string name="half_highlight_farmer_payment">ፍርቂ ናይ %1$s</string>
+    <string name="delete_final_loan_settlement_message">ኩሎም ልቓሓት ክስረዙን ኩሎም ፋክቸራት ከም ክፍሊት ተዓጽዮም ዝብል ምልክት ክግበረሎምን እዩ። ክትቅጽል ትደሊ ዲኻ?</string>
+    <string name="empty_factur_record_list">ነዚ ሓረስታይ ዝኸውን ፋክቸር መዝገብ የለን።</string>
+    <string name="total_unpaid_factur">ጠቕላላ ዘይተኸፍለ ፋክቱር</string>
+    <string name="total_loan">ጠቕላላ ልቓሕ</string>
+    <string name="total_balance">ጠቕላላ ገንዘብ</string>
+    <string name="box_placeholder_final_loan">ምስቲ ልቓሕን ክፍሊትን ዝተኣሳሰር መግለጺ ወይ መተሓሳሰቢ</string>
+
+
+    --farmerDeal
+    <string name="top_appbar_farmer_deal_screen">ውዕል ሓረስታይ ስክሪን</string>
+    <string name="empty_farmer_deal_list">ገና ሓረስታይ ኣይተወሰኸን፣ መጀመርታ ውዕል ፍጠሩ!</string>
+    <string name="delete_content_farmer_deal">ነዚ ናይ ሓረስታይ ውዕል ክትድምስሶ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+
+    --addFarmerDeal
+    <string name="top_appbar_farmer_deal_add">ውዕል ሓረስታይ ምውሳኽ ስክሪን</string>
+    <string name="add_farmer">ሓረስታይ ወስኽ</string>
+    <string name="farmer_already_exists">ሓረስታይ ድሮ ኣሎ።</string>
+    <string name="farmer_added_successfully">ሓረስታይ ብዓወት ተወሰኸ</string>
+
+    --addProductAndTransportationDeal
+    <string name="top_appbar_product_and_transportation_deal_add">ውዕል ፍርያትን መጓዓዝያን ምውሳኽ</string>
+    <string name="registration_details">ዝርዝር ምዝገባ</string>
+    <string name="empty_product_and_transportation_deal_list">ገና ዝኾነ ፍርያት ኣይተወሰኸን!</string>
+    <string name="selected_product">ፍርያት ምረጽ :</string>
+    <string name="transportation_details">ዝርዝር መጓዓዝያ %1$s</string>
+    <string name="commission_kg_per_gabya">ዕያር ኪሎ ንሓደ ጋብያ :</string>
+    <string name="empty_product_and_transportation_message">ናይ መጓዓዝያን፣ ዕያር ኪሎ ንሓደ ጋብያ ፣ ኣእቲኻ ፍርያት ምረጽ</string>
+    <string name="add_product">ፍርያት ወስኽ</string>
+
+    --addCommissionDeal
+    <string name="top_appbar_commission_deal_add">ውዕል ኮሚሽን ወስኽ</string>
+    <string name="add_commission">ኮሚሽን ወስኽ</string>
+    <string name="sells_range">መሸጣ ልዕሊ :</string>
+    <string name="sells_commission">ኮሚሽን መሸጣ :</string>
+    <string name="commission_toast_add">መሸጣ ልዕሊ : %1$s \n መሸጣ ኮሚሽን : %2$s</string>
+    <string name="empty_commission_message">መሸጣ ልዕሊን መሸጣ ኮሚሽንን ምላእ</string>
+    <string name="commission_list_of">ዝርዝር ኮሚሽን ናይ %1$s</string>
+    <string name="empty_commission_list">ን%1$s ዝኸውን ኮሚሽን ገና ኣይተወሰኸን!</string>
+    <string name="conflict_sell_range">ግርጭት…መሸጣ ኮሚሽንን ድሮ ኣሎ።</string>
+    <string name="commission_added_successfully">ኮሚሽን ብዓወት ተወሰኸ</string>
+
+    --updateFarmerDeal
+    <string name="top_appbar_farmer_deal_update">ምሕዳስ ውዕል ሓረስታይ ስክሪን</string>
+    <string name="update_farmer">ሓረስታይ ምሕዳስ</string>
+    <string name="farmer_updated_successfully">ሓረስታይ ብዓወት ተሓዲሱ</string>
+
+    --updateProductAndTransportationDeal
+    <string name="top_appbar_product_and_transportation_deal_update">ምሕዳስ ውዕል ፍርያትን መጓዓዝያን ስክሪን</string>
+    <string name="newly_added_registration_details">ሓደስቲ ዝተወሰኹ ፍርያት ምስ ዝርዝር ኮሚሽኖም</string>
+    <string name="update_product">ፍርያት ምሕዳስ</string>
+    <string name="product_updated_successfully">ፍርያት ብዓወት ተሓዲሱ</string>
+
+    --updateCommissionDeal
+    <string name="top_appbar_commission_deal_update">ምሕዳስ ውዕል ኮሚሽን ስክሪን</string>
+    <string name="update_commission">ኮሚሽን ምሕዳስ</string>
+    <string name="commission_updated_successfully">ኮሚሽን ብዓወት ተሓዲሱ</string>
+    <string name="delete_all_commission">ኩሉ ኮሚሽን ምድምሳስ</string>
+    <string name="delete_selected_commission">%1$s ዝተመርጹ ኮሚሽናት ምድምሳስ</string>
+    <string name="delete_content_commission">ነዚ ኮሚሽን ክትድምስስዎ ከም እትደልዩ ርግጸኛታት ዲኹም?</string>
+    <string name="delete_content_multiple_commission">%1$s ዝተመርጸ ኮሚሽን ክስረዝ እዩ፣ ርግጸኛ ዲኻ ክትቅጽል ትደሊ?</string>
+
+    --detailFarmerDeal
+    <string name="top_appbar_farmer_deal_detail">ዝርዝር ናይ ሓረስታይ ውዕል</string>
+    <string name="add_product_and_transportation_deal">ውዕል ፍርያትን መጓዓዝያን ምውሳኽ</string>
+    <string name="add_commission_deal">ውዕል ኮሚሽን ምውሳኽ</string>
+    <string name="add_deal">ውዕል ወስኽ</string>
+    <string name="show_edit_deal">ውዕል ምሕዳስ አርኢ</string>
+    <string name="hide_edit_deal">ውዕል ምሕዳስ ሕባእ</string>
+    <string name="empty_product_deal_detail_list">ናይዚ ሓረስታይ ፍርያት ኣይተረኽበን።</string>
+    <string name="empty_commission_deal_detail_list">ናይዚ ፍርያት ዝኾነ ኮሚሽን ኣይተረኽበን።</string>
+
+    --detailCommissionOfProduct
+    <string name="top_appbar_commission_deal_detail">ዝርዝር ኮሚሽን ፍርያት</string>"
+
+
+    --Transaction
+    --transaction tab screen
+    <string name="top_appbar_transaction_tab">ዕማም ንግዲ ስክሪን</string>
+    <string name="unpaid_customers_transaction_tab">ዘይክፈሉ ዓማዊል</string>
+    <string name="factur_lists_transaction_tab">ዝርዝር ፋክቱር</string>
+
+    --allUnPaidCustomersScreen
+    <string name="pay_button_all_unpaid_customers_table">ክፈል</string>
+    <string name="payment_title_all_unpaid_customers">ክፍሊት ኣረጋግጽ</string>
+    <string name="payment_content_all_unpaid_customers">እዚ ዓሚል መሸጣ ክትከፍሎ ከም እትደልዩ ርግጸኛ ዲኻ?</string>
+    <string name="grand_total_all_unpaid_customers_table">ጠቕላላ ደንጉዩ ዝተኸፍለ መሸጣ : </string>
+    <string name="empty_all_unpaid_customers_list">ዝኾነ ዘይተኸፍለ መዝገብ ዓማዊል ኣይተረኽበን።</string>
+
+    --allFacturListScreen
+    <string name="empty_all_factur_list">ዝኾነ ዝርዝር ፉክቱር ኣይተረኽበን።</string>
+    <string name="edit_button_all_factur_list_table">%1$s ዝተመርጹ ፋክቱራት ኣሐድስ</string>
+    <string name="edit_title_all_factur_list">ምውሳድ ፋክቱር ሓረስታይ</string>
+    <string name="grand_total_all_factur_list_table">ጠቕላላ ክፍሊት ሓረስታይ : </string>
+
+
+
+
+    -- Note
+    -- add note screen
+    <string name="top_appbar_note_add">ኖት ምውሳኽ ስክሪን</string>
+    <string name="empty_field_note_add">ኣርእስትን ትሕዝቶን ኣእትዉ</string>
+    <string name="enter_your_title_note_add">ኣርእስትኻ ኣእቱ</string>
+    <string name="enter_your_content_note_add">ኣብዚ ጽሑፍካ ጽሓፍ ....</string>
+
+    -- edit note screen
+    <string name="top_appbar_note_edit">ምሕዳስ ኖት ስክሪን</string>
+    <string name="delete_content_note_edit">ነዚ መዘኻኸሪ ክትድምስሶ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+
+    -- home note screen
+    <string name="top_appbar_note_home">ኖት መዘኻኸሪ ስክሪን</string>
+    <string name="empty_note_list">ገና ዝኾነ ኖት መዘኻኸሪ ኣይተወሰኸን!</string>
+
+    --workFlow
+    --finance sidebar
+    <string name="dashboard">ዳሽቦርድ</string>
+    <string name="cash_flow">ዋሕዚ ገንዘብ</string>
+    <string name="sales_analysis">ትንታነ መሸጣታት</string>
+    <string name="personal_finance_tracker">ውልቃዊ ፋይናንስ መከታተሊ</string>
+    <string name="wedi_hagos_berdura">ወዲ-ሓጎስ-በርዱራ</string>
+    <string name="total_net_amount">ጠቕላላ ህሉው ገንዘብ</string>
+    <string name="nakfa">ናቕፋ</string>
+    <string name="select_month">ወርሒ ምረጽ</string>
+    <string name="select_year">ዓመት ምረጽ</string>
+    <string name="deposit">ዝተቐመጠ ገንዘብ</string>
+    <string name="withdrawal">ዝወጸ ገንዘብ</string>
+
+    --budget
+    <string name="total_sells_balance">ጠቕላላ መሸጣ ገንዘብ</string>
+    <string name="total_variance">ዝያዳ/ጎዶሎ</string>
+    <string name="budget_added">ባጀት ብዓወት ተወሰኸ</string>
+    <string name="budget_updated">ባጀት ብዓወት ተሓዲሱ</string>
+
+    --assetsGoals
+    <string name="excess_or_loss">ዝያዳ/ጎደሎ</string>
+    <string name="net_excess">ጽሩይ ዝያዳ</string>
+    <string name="net_loss">ጽሩይ ጎደሎ</string>
+    <string name="max_total_sells">ዝለዓለ ጠቕላላ መሸጣ</string>
+    <string name="max_paid_sells">ዝለዓለ ክፉል መሸጣ</string>
+    <string name="max_unpaid_sells">ዝለዓለ ዘይተኸፍለ መሸጣ</string>
+    <string name="paid_sells">ክፉል መሸጣ</string>
+    <string name="unpaid_sells">ዘይተኸፍለ መሸጣ</string>
+    <string name="sales_chart_of_year">መሸጣ ቻርት ናይ %1$s</string>
+    <string name="yearly_sells_categories">ዓመታዊ ጸብጻብ መሸጣታት</string>
+    <string name="total_paid_sells">ጠቕላላ ክፉል መሸጣ</string>
+    <string name="total_unpaid_sells">ጠቕላላ ዘይተኸፍለ መሸጣ</string>
+    <string name="total_pending_sells">ጠቕላላ ዘይተወሰነ መሸጣ</string>
+    <string name="total_expense">ጠቕላላ ወጻኢታት</string>
+    <string name="total_farmer_expense">ጠቕላላ ወጻኢታት ሓረስታይ</string>
+    <string name="total_late_payments">ጠቕላላ ደንጉዩ ዝተኸፍለ ክፍሊት</string>
+    <string name="notification_content_sells">ኩሉ መሸጣታት ናይዚ ዓመት ተፈቲሹ ኣሎ፡ ገሊኡ ግን ገና ዘይተወሰኑ ኣለዉ። ርኣይዎም ኢኹም። %1$s %2$s መሸጣታት ኣለዉ። \n %3$s</string>
+    <string name="monthly_breakdown">ወርሓዊ ጸብጻባት</string>
+    <string name="total_excess">ጠቕላላ ዝያዳ</string>
+    <string name="total_loss">ጠቕላላ ጎደሎ</string>
+    <string name="total_sells_of_year">ጠቕላላ መሸጣታት %1$s</string>
+    <string name="total_factur_of_year">ጠቕላላ ፋክቱር %1$s</string>
+    <string name="total_expenses_of_year">ጠቕላላ ወጻኢታት %1$s</string>
+    <string name="max_farmer_payments">ዝለዓለ ክፍሊት ሓረስታይ</string>
+    <string name="max_profit">ዝለዓለ ኣታዊ</string>
+    <string name="yearly_farmer_payments_and_profits_categories">ዓመታዊ መኽሰብን ክፍሊትን ሓረስታይ ጸብጻብ</string>
+    <string name="total_profit">ጠቕላላ ኣታዊ</string>
+    <string name="notification_content_farmer_payments">ኩሎም ናይ ሓረስቶት ፋክቱር ናይዚ ዓመት ተፈቲሹ ኣሎ፡ ገሊኡ ግን ገና ዘይተሰርሐ ፋክቱር ኣሎ። ርኣይዎም ኢኹም። %1$s %2$s ናይ ሓረስታይ ክፍሊት ኣለዉ። %3$s</string>
+    <string name="facturs">ፋክቱራት</string>
+    <string name="profits">ኣታዊታት</string>
+    <string name="total_paid_facturs">ጠቕላላ ክፉል ፋክቱራት</string>
+    <string name="total_unpaid_facturs">ጠቕላላ ዘይተኸፍለ ፋክቱራት</string>
+    <string name="total_half_paid_facturs">ጠቕላላ ፍርቂ ክፉል ፋክቱራት</string>
+    <string name="total_inProgress_facturs">ጠቕላላ ዘይተሰርሐ ፋክቱራት</string>
+    <string name="facturs_and_profits_chart_of_year">ፋክቱራትን ኣታውን ቻርት ናይ %1$s</string>
+    <string name="excess_short_indicator">(ዝያ.)</string>
+    <string name="loss_short_indicator">(ጎደ.)</string>
+
+    --dashboardIncomeExpense
+    <string name="max_deposit">ዝለዓለ ዝተቐመጠ</string>
+    <string name="max_withdrawal">ዝለዓለ ዝወጸ</string>
+    <string name="total_deposit">ጠቕላላ ዝተቐመጠ ገንዘብ</string>
+    <string name="total_withdrawal">ጠቕላላ ዝወጸ ገንዘብ</string>
+    <string name="deposit_and_withdrawal_chart_of_year">ዝተቐመጠን ዝወጸን ገንዘብ %1$s</string>
+    <string name="yearly_budget_categories_of_year">ዓመታዊ ባጀት ምድባት %1$s</string>
+    <string name="net_amount_of_year">ጠቕላላ መጠን ገንዘብ %1$s</string>
+
+    --depositsWithdrawals
+    <string name="deposit_withdrawal_details">ዝርዝር ምውጻእን ተቐማጢን ገንዘብ</string>
+    <string name="delete_content_deposit_withdrawal">ነዚ ትራንዛክሽን ክትድምስሶ ከም እትደሊ ርግጸኛ ዲኻ?</string>
+
+    --common components
+    <string name="currency_us">$ </string>
+    <string name="currency_eri">ናቕፋ</string>
+    <string name="confirm">እወ</string>
+    <string name="cancel">ኖኖ</string>
+    <string name="save">ኣሐድስ</string>
+    <string name="delete">ደምስስ</string>
+    <string name="dismiss">ምስንባት</string>
+    <string name="yes">እወ</string>
+    <string name="no">ኣይኮነን</string>
+    <string name="done">ወድእ</string>
+    <string name="to">ክሳብ</string>
+    <string name="add">ወስኽ</string>
+    <string name="submit">ኣእትው</string>
+    <string name="clear">ኣጽሪ</string>
+    <string name="retry">ዳግማይ ፈትን።</string>
+    <string name="finish">ውዕል ወድእ</string>
+    <string name="info">ሓበሬታ</string>
+    <string name="Only">እቶም</string>
+    <string name="or">ወይ </string>
+    <string name="search">ፈትሽ …</string>
+    <string name="loading">ኣብ ምጽናት ኣሎ …</string>
+    <string name="update">ኣሐድስ</string>
+    <string name="select_status">ክፍሊት ምረጽ</string>
+    <string name="select_date">ዕለት ምረጽ</string>
+    <string name="cash">ገንዘብ</string>
+    <string name="empty_field_message">ቦታ ባዶ ክኸውን ኣይክእልን እዩ።</string>
+    <string name="confirm_delete">ምድምሳስ ኣረጋግጽ</string>
+    <string name="english">ኢንግሊሽ</string>
+    <string name="tigrigna">ትግሪኛ</string>
+    <string name="click_here_to_sign">ንምፍራም ኣብዚ ጠውቑ</string>
+    <string name="no_changes_made">ዝኾነ ለውጢ ኣይተገብረን።</string>
+    <string name="information">ሓበሬታ: </string>
+    <string name="information_content">ተወሳኺ ፍርያት ክትውስኹ ምስ እትደልዩ "ፍርያት ወስኽ" ዝብል ቁልፊ ጠውቑ፣ ዝደለኹሞ ፍርያት ምስ ኣተኹም ምስ ወዳእኩም፣ ድሕሪኡ ንላዕሊ ስዋይፕ ብምግባር ናብ ዝቕጽል ስክሪን ንምኻድ "ወድእ" ዝብል ቁልፊ ረኺብኩም !!</string>
+    <string name="factur_warning">%1$s መጠንቀቕታ ፋክቱር</string>
+    <string name="on_authentication_fail">ንኽቕጽል ምርግጋጽ</string>
+    <string name="not_available">N/A</string>
+    <string name="notification">ሓበሬታ</string>
+    <string name="category">ምደባ</string>
+    <string name="select_category">ምድብ ምረጽ</string>
+    <string name="mark_returned">ደምስስ</string>
+    <string name="kisha">ኪሻ</string>
+
+
+    --tables headers
+    <string name="sells_date_header">ዕለት መሸጣ</string>
+    <string name="gabya_no_header">ቑጽሪ ጋብያ</string>
+    <string name="customer_name_header">ስም ዓሚል</string>
+    <string name="product_header">ፍርያት</string>
+    <string name="quantity_header">ብዝሒ</string>
+    <string name="total_header">ጠቕላላ</string>
+    <string name="pay_header">ክፍሊት</string>
+    <string name="date_header">ዕለት</string>
+    <string name="shared_farmer_name_header">መፋርቅቲ ሓረስታይ</string>
+    <string name="farmer_name_header">ስም ሓረስታይ</string>
+    <string name="status_header">ክፍሊት</string>
+    <string name="taker_name_header">ስም ወሳዲ</string>
+    <string name="token_date_header">ዕለት ምውሳድ</string>
+    <string name="thija_gabya_header">ትሕጃ ጋብያ</string>
+    <string name="type_header">ዓይነት</string>
+    <string name="amount_header">ብዝሒ</string>
+    <string name="price_header">መሸጣ ዋጋ</string>
+    <string name="giver_name_header">ስም ወሃቢ</string>
+    <string name="contact_header">ቑጽሪ-ተሌፎን</string>
+    <string name="address_header">ቦታ ሕርሻ</string>
+    <string name="code_header">ኮድ</string>
+    <string name="description_header">መግለጺ/ምኽንያት</string>
+    <string name="farmer_kg_header">ኪሎ ሓረስታይ</string>
+    <string name="farmer_sells_header">መሸጣ ሓረስታይ</string>
+    <string name="pure_kg_header">ሳፊ ኪሎ</string>
+    <string name="product_transport_header">ናይ መኪና</string>
+    <string name="kg_header">ብ ኪሎ</string>
+    <string name="kg_reduction_header">ናይ ዕያር</string>
+    <string name="total_kg_commission_header">ጠቕላላ ኪሎ ኮሚሽን</string>
+    <string name="commission_sells_header">ኮሚሽን መሸጣ</string>
+    <string name="total_sells_commission_header">ጠቕላላ ኮሚሽን መሸጣ</string>
+    <string name="payment_date_header">ዕለት ምኽፋል</string>
+    <string name="number_header">ተ.ቁ</string>
+
+
+    <string name="farmer_name">ስም ሓረስታይ: %1$s</string>
+    <string name="contact">ቑጽሪ-ተሌፎን: %1$s</string>
+    <string name="address">ቦታ ሕርሻ: %1$s</string>
+    <string name="date_created">ዝኣተወሉ ዕለት: %1$s</string>
+    <string name="product_name">ስም ፍርያት : %1$s</string>
+    <string name="transportation_deal">ውዕል መኪና : %1$s</string>
+    <string name="transportation_cost">ናይ መኪና %1$s</string>
+    <string name="kg_commission">ኪሎ ኮሚሽን %1$s</string>
+    <string name="sells_above">መሸጣ ልዕሊ : %1$s</string>
+    <string name="commission">ኮሚሽን መሸጣ %1$s</string>
+
+    <string name="date">ዕለት: %1$s</string>
+    <string name="car_type">ዓይነት መኪና: %1$s</string>
+    <string name="code">ኮድ: %1$s</string>
+    <string name="quantity">ብዝሒ : %1$s</string>
+    <string name="product">ፍርያት: %1$s</string>
+    <string name="shared_farmer_name">መፋርቅቲ ሓረስታይ: %1$s</string>
+    <string name="farmer_payment_status">ክፍሊት ሓረስታይ: %1$s</string>
+
+    <string name="driver_name">ስም ኣውቲስታ: %1$s</string>
+    <string name="total_quantity">ጠቕላላ ብዝሒ: %1$s</string>
+
+
+    <string name="reported_by">ጸብጻብ ብ</string>
+    <string name="reporter_signature">ፌርማ ሪፖርተር</string>
+    <string name="reviewed_by">ተረጋጊጹ ብ</string>
+    <string name="reviewer_signature">ፌርማ ገምጋሚ</string>
+
+
+    <string name="investor_date_submission">ዕለት ኣውፋሪ</string>
+    <string name="investor_name_submission">ስም ኣውፋሪ</string>
+    <string name="investor_signature_submission">ክታም ኣውፋሪ</string>
+    <string name="farmer_date_submission">ዕለት ሓረስታይ</string>
+    <string name="farmer_name_submission">ስም ሓረስታይ</string>
+    <string name="farmer_signature_submission">ክታም ሓረስታይ</string>
+
+
+    --dates
+    <string name="current_week">ህሉው ሰሙን</string>
+    <string name="current_month">ህሉው ወርሒ</string>
+    <string name="all_dates">ኩሉ ዕለታት</string>
+    <string name="today">ሎሚ</string>
+    <string name="years">ዓመታት</string>
+    <string name="months">ኣዋርሕ</string>
+    <string name="days">መዓልታት</string>
+
+
+    --days
+    <string name="monday">ሰኑይ</string>
+    <string name="tuesday">ሰሉስ</string>
+    <string name="wednesday">ረቡዕ</string>
+    <string name="thursday">ሓሙስ</string>
+    <string name="friday">ዓርቢ</string>
+    <string name="saturday">ቀዳም</string>
+    <string name="sunday">ሰንበት</string>
+
+
+    --months
+    <string name="jan">ጥሪ</string>
+    <string name="feb">የካቲ</string>
+    <string name="mar">መጋቢ</string>
+    <string name="apr">ሚያዝ</string>
+    <string name="may">ግንቦ</string>
+    <string name="jun">ሰነ</string>
+    <string name="jul">ሓምለ</string>
+    <string name="aug">ነሓሰ</string>
+    <string name="sep">መስከ</string>
+    <string name="oct">ጥቅም</string>
+    <string name="nov">ህዳር</string>
+    <string name="dec">ታሕሳ</string>
+
+    <!-- months_long -->
+    <string name="january">ጥሪ</string>
+    <string name="february">ለካቲት</string>
+    <string name="march">መጋቢት</string>
+    <string name="april">ሚያዝያ</string>
+    <string name="mayM">ግንቦት</string>
+    <string name="june">ሰነ</string>
+    <string name="july">ሓምለ</string>
+    <string name="august">ነሓሰ</string>
+    <string name="september">መስከረም</string>
+    <string name="october">ጥቅምቲ</string>
+    <string name="november">ሕዳር</string>
+    <string name="december">ታሕሳስ</string>
+
+
+
+    -- status
+    <string name="paid">ተኸፊሉ</string>
+    <string name="unpaid">ኣይተኸፍለን</string>
+    <string name="half_paid">ፍርቒ ተኸፊሉ</string>
+    <string name="late_payment">ድሒሩ ዝተኸፍለ</string>
+    <string name="payment_closed">ሕሳብ ተዓጽዩ</string>
+    <string name="pending">ኣይተሰርሐን</string>
+    <string name="in_progress">ዘይተወሰነ</string>
+
+    <string name="not_found">ኣይተረኽበን</string>
+
+    --validation
+    <string name="select_product">ፍርያት ምረጽ</string>"
+    <string name="enter_quantity">ብዝሒ ምላእ</string>"
+    <string name="invalid_quantity">ዘይቅኑዕ ብዝሒ፣ ምሉእ ቁስሪ ምላእ</string>"
+
+
+    --products
+    <string name="orange">ኣራንሺ</string>
+    <string name="tomato">ኮሚደረ</string>
+    <string name="pepper">ጉዕ</string>
+    <string name="papaya">ፓፓዮ</string>
+    <string name="guava">ዘይትቡን</string>
+    <string name="mango">ማንጉስ</string>
+    <string name="lemon">ለሚን</string>
+    <string name="onion">ሽጉርቲ</string>
+    <string name="potato">ድንሽ</string>
+    <string name="mandarin">ማንዳሪን</string>
+    <string name="pepperoni">ፐፐሮኒ</string>
+    <string name="zucchini">ዙኪኒ</string>
+    <string name="carrot">ካሮት</string>
+    <string name="kawlo">ካውሎ</string>
+    <string name="duba">ዱባ</string>
+    <string name="salad">ሳላጣ</string>
+    <string name="white_onion">ጻዕዳ ሽጉርቲ</string>
+    <string name="red_root">ቐይሕ ሱር</string>
+    <string name="vegetable">ኣሕምልቲ</string>
+    <string name="apple">ቱፋሕ</string>
+    <string name="ananias">ኣናንያስ</string>
+    <string name="birchiq">ብርቺቕ</string>
+    <string name="jirjir">ጅርጅር</string>
+    <string name="bamia">ባሚያ</string>
+    <string name="banana">ባናና</string>
+    <string name="empty_product">"ዝኾነ ፍርያት የለን"</string>
+
+
+    --search dates --
+    <string name="preset_today">ሎሚ</string>
+    <string name="preset_yesterday">ትማሊ</string>
+    <string name="preset_last_7_days">ናይ 7 መዓልቲ</string>
+    <string name="preset_last_14_days">ናይ 14 መዓልቲ</string>
+    <string name="preset_last_30_days">ናይ 30 መዓልቲ</string>
+    <string name="preset_last_90_days">ናይ 90 መዓልቲ</string>
+    <string name="preset_this_week">እዚ ሰሙን</string>
+    <string name="preset_last_week">ናይ ዝሓለፈ ሰሙን</string>
+    <string name="preset_this_month">እዚ ወርሒ</string>
+    <string name="preset_last_month">ናይ ዝሓለፈ ወርሒ</string>
+    <string name="preset_this_quarter">እዚ 3 ወርሒ</string>
+    <string name="preset_last_quarter">ናይ ዝሓለፈ 3 ወርሒ</string>
+    <string name="preset_this_half_year">እዚ 6 ወርሒ</string>
+    <string name="preset_last_half_year">ናይ ዝሓለፈ 6 ወርሒ</string>
+    <string name="preset_this_year">እዚ ዓመት</string>
+    <string name="preset_last_year">ናይ ዝሓለፈ ዓመት</string>
+
+
+    <string name="surplus">ትርፊ</string>
+    <string name="loan_fully_repaid">ልቓሕ ምሉእ ተኸፊሉ</string>
+    <string name="overpaid">ተወሳኺ: %1$s</string>
+    <string name="fully_settled">ምሉእ ብምሉእ ሰፊሩ</string>
+    <string name="remained">ዝተረፈ: %1$s</string>
+    <string name="amount_remaining_loan">ዝተረፈ ልቓሕ</string>
+    <string name="amount_surplus_factur">ትርፊ ፋክቱር</string>
+
+</resources>

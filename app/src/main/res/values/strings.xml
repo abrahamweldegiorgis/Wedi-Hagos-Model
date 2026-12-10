@@ -1,0 +1,721 @@
+<resources>
+    <string name="app_name" translatable="false">Wedi Hagos </string>
+
+    <string name="wedi_hagos">WEDI HAGOS</string>
+    <string name="developed_by_21_4L">Developed by: 21 4L</string>
+
+    --- homeApp
+    <string name="top_appbar_home_screen">Home Screen</string>
+    <string name="daily_sells">Daily Sells</string>
+    <string name="gabya">Gabya</string>
+    <string name="gabya_management">Gabyas</string>
+    <string name="transactions">Transactions</string>
+    <string name="deal">Deal</string>
+    <string name="loans">Loans</string>
+    <string name="note">Note</string>
+    <string name="work_flow">Work Flow</string>
+
+    <string name="database_exported">Database Exported</string>
+    <string name="database_imported">Database Imported</string>
+    <string name="please_wait_while_fetching_and_importing_database">Please wait while Fetching and Importing Database …</string>
+    <string name="please_wait_while_exporting_database">Please wait while Exporting Database …</string>
+
+    --navigation drawer
+    <string name="navigation_header">Navigation Header</string>
+    <string name="file">File</string>
+    <string name="profile">Profile</string>
+    <string name="backup">Backup</string>
+    <string name="restore">Restore</string>
+    <string name="language">Language</string>
+    <string name="applock_options">AppLock Options</string>
+    <string name="settings">Settings</string>
+    <string name="app_lock_options">App Lock Options</string>
+    <string name="page">Page</string>
+    <string name="lock_rotation_landscape">Lock Rotation Landscape</string>
+
+
+    --dailySells
+    <string name="top_appbar_daily_sells_screen">All Sells Screen</string>
+    <string name="empty_daily_sells_list">No available Daily Sells Record found on this Day.</string>
+    <string name="no_dates_added_yet">No dates Added Yet</string>
+    <string name="no_dates_added_yet_for">No dates Added Yet for the %1$s</string>
+    <string name="select_year_first">Select a Year first!</string>
+    <string name="select_month_first">Select a Month first!</string>
+
+
+    --homeSells
+    <string name="current_sells">Current Sells: %1$s</string>
+    <string name="farmer_payment">Far. Payment</string>
+    <string name="sells">Sells</string>
+    <string name="profit">Profit</string>
+    <string name="factur">Factur</string>
+    <string name="report">Report</string>
+    <string name="general_transported">General Transported</string>
+
+        --seachScreen
+    <string name="top_appbar_search_screen">Search Screen</string>
+
+
+        --code
+    <string name="top_appbar_code_screen">Code Screen</string>
+    <string name="empty_code_list">No Codes Added Yet!</string>
+    <string name="delete_content_multiple_code">%1$s Selected Codes will be deleted, Are you sure you want to continue?</string>
+    <string name="delete_all_content_code">Delete All Codes</string>
+    <string name="delete_selected_code">Delete %1$s Selected Codes</string>
+    <string name="delete_content_code">Are you sure you want to delete this Code?</string>
+    <string name="empty_code_record_list">No Codes Added for this General Transported!</string>
+    <string name="grand_total_code_table">Total Quantity of Products:</string>
+
+        --addCode
+    <string name="top_appbar_add_code_screen">Add Code Screen</string>
+    <string name="conflict_code">Conflict…Code Already Exist</string>
+    <string name="code_added_successfully">Code Added Successfully</string>
+    <string name="add_code">Add Code</string>
+    <string name="invalid_farmer_name">Invalid Farmer Name! Please select from the list.</string>
+    <string name="check_product_existence">Invalid Product! Farmer Does not have this Product. Create Deal for this Product of Farmer first!!</string>
+
+        --updateCode
+    <string name="top_appbar_update_code_screen">Update Code Screen</string>
+    <string name="update_code">Update Code</string>
+    <string name="code_updated_successfully">Code Updated Successfully</string>
+
+         --generalTransported
+    <string name="top_appbar_general_transported_screen">General Transported Screen</string>
+    <string name="empty_general_transported_list">"No Car Added Yet, Create a General Transported First!</string>
+    <string name="no_products">No products</string>
+    <string name="delete_general_transported_validation">You can not delete this GeneralTransported, it contains list of Code. To delete this car you need to delete all the code associated with it.</string>
+
+        --addGeneralTransported
+    <string name="top_appbar_add_general_transported_screen">Add General Transported Screen</string>
+    <string name="general_transported_added_successfully">General Transported Added Successfully</string>
+    <string name="invalid_address">Invalid Address! Please select from the list.</string>
+    <string name="product_added_successfully">Product Added Successfully</string>
+    <string name="empty_product_and_quantity">Please enter Product and Quantity</string>
+    <string name="product_list_title">Product List</string>
+
+    --updateGeneralTransported
+    <string name="top_appbar_update_general_transported_screen">Update General Transported Screen</string>
+    <string name="update_general_transported">Update General Transported</string>
+    <string name="general_transported_updated_successfully">General Transported Updated Successfully</string>
+    <string name="delete_selected_general_transported">Are you sure you want to delete this General Transported?</string>
+    <string name="delete_content_product">Are you sure you want to delete this Product?</string>
+    <string name="delete_content_multiple_product">%1$s Selected Products will be deleted, Are you sure you want to continue?</string>
+    <string name="update_product_and_quantity">Update Product and Quantity</string>
+    <string name="delete_all_product">Delete All Products</string>
+    <string name="delete_selected_Product">Delete %1$s Selected Products</string>
+    <string name="product_already_used">Product is used in some farmer codes. To delete this product, Clear codes related to this product first.</string>
+    <string name="address_already_used">You can not change this address, because it has found this address has a related data in the code list on this date,
+        if you want to change it you should delete the codes related to this address first.</string>
+    <string name="more">[+%1$s More]</string>
+    <string name="less">[%1$s Less]</string>
+
+
+    --productSells
+        --homeSells
+    <string name="grand_total_sell">Grand Total Sell:</string>
+    <string name="empty_sells_day_record">No product sells available, Create a General Transported First!!</string>
+    <string name="empty_sells_list">No available %1$s Sells Record found on this Day.</string>
+    <string name="status_updated">%1$s Status Updated</string>
+    <string name="delete_content_sell">Are you sure you want to delete this sell?</string>
+    <string name="delete_all_content_sells">Delete All %1$s Sells</string>
+    <string name="delete_selected_sells">Delete %1$s Selected %2$s Sells</string>
+    <string name="delete_content_multiple_sells">%1$s Selected Sells will be deleted, Are you sure you want to continue?</string>
+    <string name="with_kisha">Kisha (0.0)</string>
+    <string name="with_gabya">Standard (10.0 / gabya)</string>
+    <string name="custom_gabya">Custom Gabya</string>
+    <string name="gabya_deduction">Deduction: (%1$s / gabya)</string>
+
+    --addSells
+    <string name="top_appbar_sell_add">Add Sells Screen</string>
+    <string name="sells_added_successfully">Sells Added Successfully</string>
+    <string name="quantity_error_message">Check Quantity of %1$s, Minimum kg should be %2$s \n Please try again</string>
+    <string name="quantity_validation_message">Quantity Validation Error</string>
+    <string name="total_amount">Total Amount : $ %1$s</string>
+    <string name="required_gabya_mortgage">Required Gabya Mortgage : $ %1$s</string>
+    <string name="gabya_mortgage">Gabya Mortgage</string>
+    <string name="kg_deduction_per_gabya">Kg Deduction per Gabya</string>
+    <string name="kg_deduction_label">Kg Deduction</string>
+    <string name="kg_deduction_custom_required">Enter a valid custom deduction per gabya</string>
+    <string name="code_not_found_message">Code Not Found</string>
+    <string name="codelist_only_locked_title">Codelist Only (Locked)</string>
+    <string name="free_code_input_unlocked_title">Free Code Input (Unlocked)</string>
+    <string name="codelist_only_locked_content">"You can only select a code from the existing list of codes. You are not allowed to fill in unregistered codes."</string>
+    <string name="free_code_input_unlocked_content">"You are free to enter any code, even if it is not registered in the list of existing codes."</string>
+
+
+
+
+    --updateSells
+    <string name="top_appbar_sell_update">Update Sells Screen</string>
+    <string name="sells_updated_successfully">Sells Updated Successfully</string>
+
+    --profit
+    <string name="empty_profit_day_record">No Profit record available, Create a General Transported First!!</string>
+    <string name="empty_profit_list">No available Profit Record found for %1$s on this Day.</string>
+
+    --report
+    --report tab screen
+    <string name="unpaid_customers">UnPaid Customers</string>
+    <string name="late_paid_customers">Late Payments</string>
+    <string name="today_report">Today Report</string>
+
+    -latePaidCustomer
+    <string name="empty_late_paid_customer_list">No available Late Paid Customers Record found on this Day.</string>
+    <string name="grand_total_late_paid_sells_table">Grand Total Late Paid Sells: </string>
+
+    --unpaidCustomers
+    <string name="empty_unpaid_customer_list">No available Unpaid Customers Record found on this Day.</string>
+    <string name="grand_total_unpaid_sells_table">Grand Total Unpaid Sells: </string>
+
+    --todayReport
+    <string name="loss_or_excess_details">Loss or Excess Details</string>
+    <string name="loss_or_excess">Loss or Excess</string>
+    <string name="loss_or_excess_amount">%1$s Amount</string>
+    <string name="delete_content_variance">Are you sure you want to delete this Variance?</string>
+    <string name="empty_today_report_list">No available Report on this Day.</string>
+    <string name="total_sells">Total Sells</string>
+    <string name="total_factur">Total Factur</string>
+    <string name="total_income">Total Income</string>
+    <string name="paid_factur">Paid Factur</string>
+    <string name="half_paid_factur">Half Paid Factur</string>
+    <string name="unpaid_factur">UnPaid Factur</string>
+    <string name="unpaid_customer_sells">UnPaid Customer Sells</string>
+    <string name="variance_info">If there are any loss or excess make sure to add it here by clicking on the button below,
+        else click on zero variance.</string>
+    <string name="loss_or_excess_add">Add Loss or Excess here</string>
+    <string name="zero_variance">Zero Variance</string>
+    <string name="loss">Loss</string>ጎደሎ
+    <string name="excess">Excess</string>ዝያዳ
+    <string name="total_balance_after_loss_or_excess">Total Balance after %1$s</string>
+
+
+    --farmerPayment
+    <string name="empty_farmer_payment_day_record">No Farmer Payment available, Create a General Transported First!!</string>
+    <string name="grand_total_farmer_payment_table">Grand Total Farmer Payment: </string>
+    <string name="empty_farmer_payment_list">No available farmer payment Record found for %1$s on this Day.</string>
+
+
+    --farmerFactur
+    <string name="pending_farmer_factur_list">%1$s Sells are available on this Date, but no Factur has been created yet.</string>
+    <string name="empty_farmer_factur_list">No available %1$s Factur found on this Day.</string>
+    <string name="empty_farmer_factur_day_record">No Farmer Factur record available, Create a General Transported First!!</string>
+    <string name="warning_content">Incomplete Status. Please check All payment Status for %1$s.
+        It has found %2$s remaining Pending Payments. This is occurred when you assign the Status earlier then adding new sells.
+    Just simply update one of the payment status to paid/unpaid to get all/latest information about the payments.</string>
+    <string name="half_total_farmer_payment">Half Total Farmer Payment :</string>
+    <string name="total_farmer_payment_table">Total Farmer Payment: </string>
+
+    --warningTable
+    <string name="grand_total_warning_table">Totals %1$s Payment: </string>
+
+
+    --expensesTab
+    <string name="expenses">Expenses</string>ወጻኢታት
+    <string name="farmer_expenses">Farmer Expenses</string>
+    <string name="check_factur_status">Facturs are displayed here, please check the status of the farmer Payments.</string>
+
+    --expenses
+    <string name="delete_content_multiple_expense">%1$s  Selected Expense will be deleted, Are you sure you want to continue?</string>
+    <string name="expense_details">Expense Details</string>
+    <string name="empty_expense_list">No available Expenses Record on this date!</string>
+    <string name="delete_all_content_expense">Delete All Expenses</string>
+    <string name="delete_selected_expense">Delete %1$s Selected Expenses</string>
+    <string name="delete_content_expense">Are you sure you want to delete this Expense?</string>
+    <string name="grand_total_expense_table">Grand Total Expense: </string>
+    <string name="update_expense">Update Expense</string>
+    <string name="expense_updated_successfully">Expense Updated Successfully</string>
+    <string name="expense_added_successfully">Expense Added Successfully</string>
+
+
+    --farmerExpense
+    <string name="delete_content_multiple_farmer_expense">%1$s  Selected Farmer Expense will be deleted, Are you sure you want to continue?</string>
+    <string name="farmer_expense_details">Farmer Expense Details</string>
+    <string name="empty_farmer_expense_list">No available Farmer Expenses Record on this date!</string>
+    <string name="delete_all_content_farmer_expense">Delete All Farmer Expenses</string>
+    <string name="delete_selected_farmer_expense">Delete %1$s Selected Farmer Expenses</string>
+    <string name="delete_content_farmer_expense">Are you sure you want to delete this Farmer Expense?</string>
+    <string name="grand_total_farmer_expense_table">Grand Total Farmer Expense: </string>
+    <string name="update_farmer_expense">Update Farmer Expense</string>
+    <string name="farmer_expense_updated_successfully">Farmer Expense Updated Successfully</string>
+    <string name="title_add_farmer_expense_to_loan">Add More information about Farmer Expense by filling his address and to whom farmer he belongs to in the fields below.</string>
+    <string name="farmer_address_header">Farmer Address</string>
+    <string name="select_address_first_to_get_list_of_farmer_names">Select Address First to get List of Farmer Names</string>
+    <string name="farmer_address">Farmer Address: %1$s</string>
+    <string name="payment_status">Payment Status</string>
+
+
+    --gabya
+    <string name="top_appbar_gabya_screen">Gabya Screen</string>
+    <string name="empty_gabya_list">No available List of Gabyas. Create your first Sell to see it here.</string>
+    <string name="gabya_details">%1$s Gabya Details</string>
+    <string name="confirm_change">Confirm Change</string>
+    <string name="confirm_mark_incomplete">%1$s will be marked as incomplete.Are you sure you want to proceed?</string>
+    <string name="is_completed">Is Completed</string>
+    <string name="returned">Returned</string>
+    <string name="not_returned">Not Returned</string>
+    <string name="select_gabya_status">Select Gabya Status</string>
+    <string name="gabya_attention_title">Pending repeated gabyas</string>
+
+
+    --loan
+    <string name="top_appbar_loan_home">Farmer Loan Screen</string>
+    <string name="empty_loan_list">No Farmer Added Yet, Create a Deal First!</string>
+
+
+    --addLoan
+    <string name="top_appbar_loan_add">Add Loan Screen</string>
+    <string name="loan_added_successfully">Loan Added Successfully</string>
+    <string name="add_loan">Add Loan</string>
+
+    --updateLoan
+    <string name="top_appbar_loan_update">Update Loan Screen</string>
+    <string name="loan_updated_successfully">Loan Updated Successfully</string>
+    <string name="update_loan">Update Loan</string>
+
+    --detailLoanTab
+    <string name="top_appbar_loan_detail_tab">Detail Loan Screen</string>
+    <string name="add_loan_tab">Add Loan</string>
+    <string name="final_loan_settlement_tab">Final Loan Settlement</string>
+
+    --loanList
+    <string name="delete_content_multiple_loan">%1$s Selected Loans will be deleted, Are you sure you want to continue?</string>
+    <string name="delete_all_content_loan">Delete All Loans</string>
+    <string name="delete_selected_loan">Delete %1$s Selected Loans</string>
+    <string name="delete_content_loan">Are you sure you want to delete this farmer Loan?</string>
+    <string name="empty_loan_record_list">No available Loan Record for this farmer.</string>
+    <string name="grand_total_loan_table">Grand Total Loan: </string>
+
+    --finalLoanSettlement
+    <string name="grand_total_farmer_payment">Grand Total Farmer Payment: </string>
+    <string name="half_highlight_farmer_payment">Half 0f %1$s</string>
+    <string name="delete_final_loan_settlement_message">All loans will be deleted and All Facturs will be marked as Payment Closed. Do you want to continue?</string>
+    <string name="empty_factur_record_list">No available Factur Record for this farmer.</string>
+    <string name="total_unpaid_factur">Total Unpaid Factur</string>
+    <string name="total_loan">Total Loan</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="box_placeholder_final_loan">Description or Note related to the loan and its payment</string>
+
+
+    --farmerDeal
+    <string name="top_appbar_farmer_deal_screen">Farmer Deal Screen</string>
+    <string name="empty_farmer_deal_list">No Farmer Added Yet, Create a Deal First!</string>
+    <string name="delete_content_farmer_deal">Are you sure you want to delete this farmer deal?</string>
+
+    --addFarmerDeal
+    <string name="top_appbar_farmer_deal_add">Add Farmer Deal</string>
+    <string name="add_farmer">Add Farmer</string>
+    <string name="farmer_already_exists">Farmer Already Exists</string>
+    <string name="farmer_added_successfully">Farmer Added Successfully</string>
+
+    --addProductAndTransportationDeal
+    <string name="top_appbar_product_and_transportation_deal_add">Add Product and Transportation Deal</string>
+    <string name="registration_details">Registration Details</string>
+    <string name="empty_product_and_transportation_deal_list">No Products  Added Yet!</string>
+    <string name="selected_product">Select Product : </string>
+    <string name="transportation_details">Transportation Detail of %1$s</string>
+    <string name="commission_kg_per_gabya">Commission in Kg per Gabya :</string>
+    <string name="empty_product_and_transportation_message">Please enter Transport Cost and Kg per Gabya and select a Product</string>
+    <string name="add_product">Add Product</string>
+
+    --addCommissionDeal
+    <string name="top_appbar_commission_deal_add">Add Commission Deal</string>
+    <string name="add_commission">Add Commission</string>
+    <string name="sells_range">Sells Range Above :</string>
+    <string name="sells_commission">Sells Commission :</string>
+    <string name="commission_toast_add">Sells Range Above : %1$s \n Sells Commission : %2$s</string>
+    <string name="empty_commission_message">Please enter Sells Range Above and Sells Commission</string>
+    <string name="commission_list_of">Commission List of %1$s</string>
+    <string name="empty_commission_list">No Commissions for %1$s Added Yet!</string>
+    <string name="conflict_sell_range">Conflict…Sells Range Already Exist</string>
+    <string name="commission_added_successfully">Commission Added Successfully</string>
+
+    --updateFarmerDeal
+    <string name="top_appbar_farmer_deal_update">Update Farmer Deal</string>
+    <string name="update_farmer">Update Farmer</string>
+    <string name="farmer_updated_successfully">Farmer Updated Successfully</string>
+
+    --updateProductAndTransportationDeal
+    <string name="top_appbar_product_and_transportation_deal_update">Update Product and Transportation Deal</string>
+    <string name="newly_added_registration_details">Newly Added Products With Their Commissions Details </string>
+    <string name="update_product">Update Product</string>
+    <string name="product_updated_successfully">Product Updated Successfully</string>
+
+    --updateCommissionDeal
+    <string name="top_appbar_commission_deal_update">Update Commission Deal</string>
+    <string name="update_commission">Update Commission</string>
+    <string name="commission_updated_successfully">Commission Updated Successfully</string>
+    <string name="delete_all_commission">Delete All Commissions</string>
+    <string name="delete_selected_commission">Delete %1$s Selected Commissions</string>
+    <string name="delete_content_commission">Are you sure you want to delete current Commission?</string>
+    <string name="delete_content_multiple_commission">%1$s Selected Commission will be deleted, Are you sure you want to continue?</string>
+
+    --detailFarmerDeal
+    <string name="top_appbar_farmer_deal_detail">Detail Farmer Deal</string>
+    <string name="add_product_and_transportation_deal">Add Product and Transportation Deal</string>
+    <string name="add_commission_deal">Add Commission Deal</string>
+    <string name="add_deal">Add Deal</string>
+    <string name="show_edit_deal">Show Edit Deal</string>
+    <string name="hide_edit_deal">Hide Edit Deal</string>
+    <string name="empty_product_deal_detail_list">No Products found for this farmer.</string>
+    <string name="empty_commission_deal_detail_list">No commissions found for this product.</string>
+
+    --detailCommissionOfProduct
+    <string name="top_appbar_commission_deal_detail">Detail Commission of Product</string>"
+
+
+    --Transaction
+    --transaction tab screen
+    <string name="top_appbar_transaction_tab">Transaction Screen</string>
+    <string name="unpaid_customers_transaction_tab">UnPaid Customers</string>
+    <string name="factur_lists_transaction_tab">Factur Lists</string>
+
+    --allUnPaidCustomersScreen
+    <string name="pay_button_all_unpaid_customers_table">Pay</string>
+    <string name="payment_title_all_unpaid_customers">Confirm Payment</string>
+    <string name="payment_content_all_unpaid_customers">Are you sure you want to pay this customer sells?</string>
+    <string name="grand_total_all_unpaid_customers_table">Grand Total Late Paid Sells : </string>
+    <string name="empty_all_unpaid_customers_list">No available UnPaid Customers Record found.</string>
+
+    --allFacturListScreen
+    <string name="empty_all_factur_list">No available List of Fucturs found.</string>
+    <string name="edit_button_all_factur_list_table">Edit %1$s Selected Facturs</string>
+    <string name="edit_title_all_factur_list">Edit Farmer Factur token</string>
+    <string name="grand_total_all_factur_list_table">Grand Total Farmer Payment : </string>
+
+
+
+
+    -- Note
+    -- add note screen
+    <string name="top_appbar_note_add">Add Note Screen</string>
+    <string name="empty_field_note_add">Please enter a title and content</string>
+    <string name="enter_your_title_note_add">Enter your title</string>
+    <string name="enter_your_content_note_add">Type your note here ....</string>
+
+    -- edit note screen
+    <string name="top_appbar_note_edit">Edit Note Screen</string>
+    <string name="delete_content_note_edit">Are you sure you want to delete this Note?</string>
+
+    -- home note screen
+    <string name="top_appbar_note_home">Note Screen</string>
+    <string name="empty_note_list">No Notes Added Yet!</string>
+
+    --workFlow
+    --finance sidebar
+    <string name="dashboard">Dashboard</string>
+    <string name="cash_flow">Cash Flow</string>
+    <string name="sales_analysis">Sales Analysis</string>
+    <string name="personal_finance_tracker">Personal Finance Tracker</string>
+    <string name="wedi_hagos_berdura">Wedi-Hagos-Berdura</string>
+    <string name="total_net_amount">TOTAL NET AMOUNT</string>
+    <string name="nakfa">NAKFA</string>
+    <string name="select_month">Select Month</string>
+    <string name="select_year">Select Year</string>
+    <string name="deposit">Deposit</string>ኣታዊ
+    <string name="withdrawal">Withdrawal</string>ወጻኢ
+
+    --budget
+    <string name="total_sells_balance">Total Sells Balance</string>
+    <string name="total_variance">Excess/Loss</string>
+    <string name="budget_added">Budget added successfully</string>
+    <string name="budget_updated">Budget updated successfully</string>
+
+    --assetsGoals
+    <string name="excess_or_loss">Excess/Loss</string>
+    <string name="net_excess">Net Excess</string>
+    <string name="net_loss">Net Loss</string>
+    <string name="max_total_sells">Max.Total Sells</string>
+    <string name="max_paid_sells">Max.Paid Sells</string>
+    <string name="max_unpaid_sells">Max.Unpaid Sells</string>
+    <string name="paid_sells">Paid Sells</string>
+    <string name="unpaid_sells">Unpaid Sells</string>
+    <string name="sales_chart_of_year">Sales Chart for %1$s</string>
+    <string name="yearly_sells_categories">Yearly Sells Categories</string>
+    <string name="total_paid_sells">Total Paid Sells</string>
+    <string name="total_unpaid_sells">Total Unpaid Sells</string>
+    <string name="total_pending_sells">Total In Progress Sells</string>
+    <string name="total_expense">Total Expenses</string>
+    <string name="total_farmer_expense">Total Farmer Expenses</string>
+    <string name="total_late_payments">Total Late Payments</string>
+    <string name="notification_content_sells">All Sells of the Year are checked, but some are still In Progress.
+        Please check them out. There are %1$s %2$s sells. \n %3$s</string>
+    <string name="monthly_breakdown">Monthly Breakdown</string>
+    <string name="total_excess">Total Excess</string>
+    <string name="total_loss">Total Loss</string>
+    <string name="total_sells_of_year">Total Sells of %1$s</string>
+    <string name="total_factur_of_year">Total Factur of %1$s</string>
+    <string name="total_expenses_of_year">Total Expenses of %1$s</string>
+    <string name="max_farmer_payments">Max.Farmer Payments</string>
+    <string name="max_profit">Max.Profit</string>
+    <string name="yearly_farmer_payments_and_profits_categories">Yearly Farmer Payments and Profits Categories</string>
+    <string name="total_profit">Total Profit</string>
+    <string name="notification_content_farmer_payments">All Farmer Peyments of the Year are checked, but some are still Pending.
+        Please check them out. There are %1$s %2$s Farmer Payments. \n %3$s</string>
+    <string name="facturs">Facturs</string>
+    <string name="profits">Profits</string>
+    <string name="total_paid_facturs">Total Paid Facturs</string>
+    <string name="total_unpaid_facturs">Total Unpaid Facturs</string>
+    <string name="total_half_paid_facturs">Total Half Paid Facturs</string>
+    <string name="total_inProgress_facturs">Total Pending Facturs</string>
+    <string name="facturs_and_profits_chart_of_year">Facturs and Profits Chart for %1$s</string>
+    <string name="excess_short_indicator">(E)</string>
+    <string name="loss_short_indicator">(L)</string>
+
+    --dashboardIncomeExpense
+    <string name="max_deposit">Max.Deposit</string>
+    <string name="max_withdrawal">Max.Withdrawal</string>
+    <string name="total_deposit">Total Deposit</string>
+    <string name="total_withdrawal">Total Withdrawal</string>
+    <string name="deposit_and_withdrawal_chart_of_year">Deposits and Withdrawals of %1$s</string>
+    <string name="yearly_budget_categories_of_year">Yearly Budget Categories of %1$s</string>
+    <string name="net_amount_of_year">Net Amount of %1$s</string>
+
+    --depositsWithdrawals
+    <string name="deposit_withdrawal_details">Deposit Withdrawal Details</string>
+    <string name="delete_content_deposit_withdrawal">Are you sure you want to delete this Transaction?</string>
+
+
+
+
+    --common components
+    <string name="currency_us">$ </string>
+    <string name="currency_eri">Nakfa</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="done">Done</string>
+    <string name="add">Add</string>
+    <string name="submit">Submit</string>
+    <string name="clear">Clear</string>
+    <string name="retry">Retry</string>
+    <string name="finish">Finish Deal</string>
+    <string name="info">Info</string>
+    <string name="Only">Only </string>
+    <string name="to">to</string>
+    <string name="or">or </string>
+    <string name="search">Search …</string>
+    <string name="loading">Loading …</string>
+    <string name="update">Update</string>
+    <string name="select_status">Select Status</string>
+    <string name="select_date">Select Date</string>
+    <string name="cash">Cash</string>
+    <string name="empty_field_message">Fields cannot be empty</string>
+    <string name="confirm_delete">Confirm Delete</string>
+    <string name="english">English</string>
+    <string name="tigrigna">Tigrinya</string>
+    <string name="click_here_to_sign">Click here to sign</string>
+    <string name="no_changes_made">No Changes Made</string>
+    <string name="information">Information: </string>
+    <string name="information_content">If you want to add more products click the Add Product button,
+        after you finish entering the desired products,
+        then swipe up to get the Next button to navigate to the next screen !! </string>
+    <string name="factur_warning">%1$s Facture Warning</string>
+    <string name="on_authentication_fail">Please authenticate to continue</string>
+    <string name="not_available">N/A</string>
+    <string name="notification">Notification</string>
+    <string name="category">Category</string>
+    <string name="select_category">Select Category</string>
+    <string name="mark_returned">Mark returned</string>
+    <string name="kisha">Kisha</string>
+
+
+    --tables headers
+    <string name="sells_date_header">Sells Date</string>ዕለት መሸጣ
+    <string name="gabya_no_header">Gabya No</string>ቑጽሪ ጋብያ
+    <string name="customer_name_header">Customer Name</string>ስም ዓሚል
+    <string name="product_header">Product</string>ፍርያት
+    <string name="quantity_header">Quantity</string>
+    <string name="total_header">Total</string>
+    <string name="pay_header">Pay</string>
+    <string name="date_header">Date</string>ዕለት
+    <string name="shared_farmer_name_header">SharedFarmer Name</string>መፋርቅቲ ሓረስታይ
+    <string name="farmer_name_header">Farmer Name</string>ስም ሓረስታይ
+    <string name="status_header">Status</string>ክፍሊት
+    <string name="taker_name_header">Taker Name</string>
+    <string name="token_date_header">Token Date</string>
+    <string name="thija_gabya_header">Thija Gabya</string>ትሕጃ ጋብያ
+    <string name="type_header">Type</string>
+    <string name="amount_header">Amount</string>ብዝሒ
+    <string name="price_header">Price</string>መሸጣ ዋጋ
+    <string name="giver_name_header">Giver Name</string>
+    <string name="contact_header">Phone Number</string>ቑጽሪ-ተሌፎን
+    <string name="address_header">Address</string>ቦታ ሕርሻ
+    <string name="code_header">Code</string>ኮድ
+    <string name="description_header">Description/Reason</string>መግለጺ/ምኽንያት
+    <string name="farmer_kg_header">Farmer Kg</string>
+    <string name="farmer_sells_header">Farmer Sells</string>
+    <string name="pure_kg_header">Pure Kg</string>
+    <string name="product_transport_header">Product Transport</string>
+    <string name="kg_header">Kg</string>ብ ኪሎ
+    <string name="kg_reduction_header">Kg Reduction</string>
+    <string name="total_kg_commission_header">Total Kg Commission</string>
+    <string name="commission_sells_header">Commission Sells</string>
+    <string name="total_sells_commission_header">Total Commission Sells</string>
+    <string name="payment_date_header">Payment Date</string>ዕለት ምኽፋል
+    <string name="number_header">S/N</string>
+
+
+    <string name="farmer_name">Farmer Name: %1$s</string>
+    <string name="contact">Phone Number: %1$s</string>
+    <string name="address">Address: %1$s</string>
+    <string name="date_created">Date Created: %1$s</string>
+    <string name="product_name">Product Name : %1$s</string>
+    <string name="transportation_deal">Transportation Deal : %1$s</string>
+    <string name="transportation_cost">Transportation Cost %1$s</string>
+    <string name="kg_commission">Kg Commission %1$s</string>
+    <string name="sells_above">Sells Above : %1$s</string>
+    <string name="commission">Sells Commission %1$s</string>
+
+    <string name="date">Date: %1$s</string>
+    <string name="car_type">CarType: %1$s</string>
+    <string name="code">Code: %1$s</string>
+    <string name="quantity">Quantity: %1$s</string>
+    <string name="product">Product: %1$s</string>
+    <string name="shared_farmer_name">SharedFarmer Name: %1$s</string>
+    <string name="farmer_payment_status">Farmer Payment Status: %1$s</string>
+
+    <string name="driver_name">Driver Name: %1$s</string>
+    <string name="total_quantity">Total Quantity: %1$s</string>
+
+
+    <string name="reported_by">Reported By</string>
+    <string name="reporter_signature">Reporter Signature</string>
+    <string name="reviewed_by">Reviewed/Confirmed By</string>
+    <string name="reviewer_signature">Reviewer Signature</string>
+
+
+    <string name="investor_date_submission">Investor Date</string>
+    <string name="investor_name_submission">Investor Name</string>
+    <string name="investor_signature_submission">Investor Signature</string>
+    <string name="farmer_date_submission">Farmer Date</string>
+    <string name="farmer_name_submission">Farmer Name</string>
+    <string name="farmer_signature_submission">Farmer Signature</string>
+
+
+    --dates
+    <string name="current_week">Current Week</string>
+    <string name="current_month">Current Month</string>
+    <string name="all_dates">All Dates</string>
+    <string name="today">Today</string>
+    <string name="years">Years</string>
+    <string name="months">Months</string>
+    <string name="days">Days</string>
+    
+    --days
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+    
+    --months_short
+    <string name="jan">Jan</string>
+    <string name="feb">Feb</string>
+    <string name="mar">Mar</string>
+    <string name="apr">Apr</string>
+    <string name="may">May</string>
+    <string name="jun">Jun</string>
+    <string name="jul">Jul</string>
+    <string name="aug">Aug</string>
+    <string name="sep">Sep</string>
+    <string name="oct">Oct</string>
+    <string name="nov">Nov</string>
+    <string name="dec">Dec</string>
+
+    <!-- months_long -->
+    <string name="january">January</string>
+    <string name="february">February</string>
+    <string name="march">March</string>
+    <string name="april">April</string>
+    <string name="mayM">May</string>
+    <string name="june">June</string>
+    <string name="july">July</string>
+    <string name="august">August</string>
+    <string name="september">September</string>
+    <string name="october">October</string>
+    <string name="november">November</string>
+    <string name="december">December</string>
+
+
+    -- status
+    <string name="paid">Paid</string>
+    <string name="unpaid">UnPaid</string>
+    <string name="half_paid">Half Paid</string>
+    <string name="late_payment">Late Payment</string>
+    <string name="payment_closed">Payment Closed</string>
+    <string name="pending">Pending</string>
+    <string name="in_progress">In Progress</string>
+
+    <string name="not_found">Not Found</string>
+
+
+    --validation
+    <string name="select_product">Select Product</string>"
+    <string name="enter_quantity">Enter Quantity</string>"
+    <string name="invalid_quantity">Invalid Quantity</string>"
+
+
+    --products
+    <string name="orange">Orange</string>
+    <string name="tomato">Tomato</string>
+    <string name="pepper">Pepper</string>
+    <string name="papaya">Papaya</string>
+    <string name="guava">Guava</string>
+    <string name="mango">Mango</string>
+    <string name="lemon">Lemon</string>
+    <string name="onion">Onion</string>
+    <string name="potato">Potato</string>
+    <string name="mandarin">Mandarin</string>
+    <string name="pepperoni">Pepperoni</string>
+    <string name="zucchini">Zucchini</string>
+    <string name="carrot">Carrot</string>
+    <string name="kawlo">Cabbage</string>
+    <string name="duba">Pumpkin</string>
+    <string name="salad">Lettuce/Salad</string>
+    <string name="white_onion">White Onion</string>
+    <string name="red_root">Red Beet</string>
+    <string name="vegetable">Vegetable</string>
+    <string name="apple">Apple</string>
+    <string name="ananias">Pineapple</string>
+    <string name="birchiq">Watermelon</string>
+    <string name="jirjir">Jirjir</string>
+    <string name="bamia">Okra</string>
+    <string name="banana">Banana</string>
+    <string name="empty_product">"No products available"</string>
+
+    -- search dates --
+    <string name="preset_today">Today</string>
+    <string name="preset_yesterday">Yesterday</string>
+    <string name="preset_last_7_days">Last 7 days</string>
+    <string name="preset_last_14_days">Last 14 days</string>
+    <string name="preset_last_30_days">Last 30 days</string>
+    <string name="preset_last_90_days">Last 90 days</string>
+    <string name="preset_this_week">This week</string>
+    <string name="preset_last_week">Last week</string>
+    <string name="preset_this_month">This month</string>
+    <string name="preset_last_month">Last month</string>
+    <string name="preset_this_quarter">This quarter</string>
+    <string name="preset_last_quarter">Last quarter</string>
+    <string name="preset_this_half_year">This 6-Month Period</string>
+    <string name="preset_last_half_year">Last 6-Month Period</string>
+    <string name="preset_this_year">This year</string>
+    <string name="preset_last_year">Last year</string>
+
+
+
+    <string name="surplus">Surplus</string>
+    <string name="loan_fully_repaid">Loan Fully Repaid</string>
+    <string name="overpaid">Overpaid: %1$s</string>
+    <string name="fully_settled">Fully Settled</string>
+    <string name="remained">Remained: %1$s</string>
+    <string name="amount_remaining_loan">Remaining Loan</string>
+    <string name="amount_surplus_factur">Surplus Factur</string>
+
+
+</resources>
